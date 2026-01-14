@@ -1,0 +1,66 @@
+name: Daily Email Campaign
+
+on:
+  schedule:
+    # Run at 9 AM UTC on weekdays (Mon-Fri)
+    # Adjust timezone as needed
+    - cron: '0 9 * * 1-5'
+  
+  # Allow manual trigger
+  workflow_dispatch:
+
+jobs:
+  send-emails:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+      
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Cache dependencies
+        uses: actions/cache@v3
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
+      
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      
+      - name: Create Gmail credentials
+        env:
+          GMAIL_CREDENTIALS: ${{ secrets.GMAIL_CREDENTIALS }}
+          GMAIL_TOKEN: ${{ secrets.GMAIL_TOKEN }}
+        run: |
+          echo "$GMAIL_CREDENTIALS" > credentials.json
+          echo "$GMAIL_TOKEN" > token.json
+          echo "✓ Credentials created from secrets"
+      
+      - name: Run email campaign
+        run: |
+          python email_agent.py \
+            --leads sample_leads_shopify.json \
+            --campaign "GitHub_Auto_$(date +%Y%m%d)"
+      
+      - name: Upload campaign logs
+        if: always()
+        uses: actions/upload-artifact@v3
+        with:
+          name: campaign-logs-${{ github.run_number }}
+          path: |
+            *.log
+            email_tracking.db
+          retention-days: 30
+      
+      - name: Cleanup credentials
+        if: always()
+        run: |
+          rm -f credentials.json token.json
