@@ -1,0 +1,23 @@
+Subject: {{COMPANY_NAME}} – quick question about your Shopify services
+
+Hi {{FIRST_NAME}},
+
+I came across {{COMPANY_NAME}} on {{SOURCE}} while reviewing Shopify partners offering {{PRIMARY_SERVICE}}.
+
+Quick question. Are you currently taking on new clients for {{PRIMARY_SERVICE}} or {{SECONDARY_SERVICE}}?
+
+I help Shopify agencies convert inbound interest into paid projects more consistently, with a clear first result delivered within 24 hours.
+
+Here is what you receive in the first 24 hours:
+
+• {{DELIVERABLE_1}}
+• {{DELIVERABLE_2}}
+• {{DELIVERABLE_3}}
+
+Pricing is ${{PRICE_USD}} flat. One time. No contract.
+
+If you do not see value, you do not pay.
+
+Open to a quick reply?
+
+{{YOUR_NAME}}

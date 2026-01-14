@@ -1,0 +1,67 @@
+[
+  {
+    "email": "info@hhp-design.com.au",
+    "first_name": "Daniel",
+    "company_name": "HHP/design",
+    "source": "Shopify Partners Directory",
+    "primary_service": "custom themes",
+    "secondary_service": "migration",
+    "deliverable_1": "Custom outreach strategy analysis",
+    "deliverable_2": "3 qualified leads delivered",
+    "deliverable_3": "Conversion tracking setup",
+    "price_usd": "497",
+    "your_name": "Your Name"
+  },
+  {
+    "email": "hello@sugoidigital.co",
+    "first_name": "Ryan",
+    "company_name": "Sugoi Digital",
+    "source": "Shopify Partners Directory",
+    "primary_service": "custom themes",
+    "secondary_service": "migration",
+    "deliverable_1": "Custom outreach strategy analysis",
+    "deliverable_2": "3 qualified leads delivered",
+    "deliverable_3": "Conversion tracking setup",
+    "price_usd": "497",
+    "your_name": "Your Name"
+  },
+  {
+    "email": "hello@devmontdigital.io",
+    "first_name": "Christie",
+    "company_name": "Devmont Digital",
+    "source": "Shopify Partners Directory",
+    "primary_service": "custom themes",
+    "secondary_service": "migration",
+    "deliverable_1": "Custom outreach strategy analysis",
+    "deliverable_2": "3 qualified leads delivered",
+    "deliverable_3": "Conversion tracking setup",
+    "price_usd": "497",
+    "your_name": "Your Name"
+  },
+  {
+    "email": "eric@coiagency.co",
+    "first_name": "there",
+    "company_name": "coi",
+    "source": "Shopify Partners Directory",
+    "primary_service": "shopify development",
+    "secondary_service": "custom themes",
+    "deliverable_1": "Custom outreach strategy analysis",
+    "deliverable_2": "3 qualified leads delivered",
+    "deliverable_3": "Conversion tracking setup",
+    "price_usd": "497",
+    "your_name": "Your Name"
+  },
+  {
+    "email": "contact@rollingpandas.studio",
+    "first_name": "there",
+    "company_name": "Rolling Pandas",
+    "source": "Shopify Partners Directory",
+    "primary_service": "shopify development",
+    "secondary_service": "custom themes",
+    "deliverable_1": "Custom outreach strategy analysis",
+    "deliverable_2": "3 qualified leads delivered",
+    "deliverable_3": "Conversion tracking setup",
+    "price_usd": "497",
+    "your_name": "Your Name"
+  }
+]

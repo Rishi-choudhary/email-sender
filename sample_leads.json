@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "email": "john.doe@example.com",
+        "first_name": "John",
+        "last_name": "Doe",
+        "company": "Acme Corp",
+        "job_title": "Marketing Director",
+        "industry": "Technology",
+        "website": "https://acmecorp.com",
+        "location": "San Francisco, CA",
+        "pain_point": "struggling with lead generation",
+        "recent_activity": "posted about marketing automation on LinkedIn",
+        "company_size": "50-100 employees",
+        "notes": "Recently expanded marketing team"
+    },
+    {
+        "id": 2,
+        "email": "jane.smith@techstart.io",
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "company": "TechStart",
+        "job_title": "CEO",
+        "industry": "SaaS",
+        "website": "https://techstart.io",
+        "location": "New York, NY",
+        "pain_point": "need better email outreach tools",
+        "recent_activity": "shared article about sales automation",
+        "company_size": "10-50 employees",
+        "notes": "Fast-growing startup"
+    },
+    {
+        "id": 3,
+        "email": "mike.johnson@globalventures.com",
+        "first_name": "Mike",
+        "last_name": "Johnson",
+        "company": "Global Ventures",
+        "job_title": "VP of Sales",
+        "industry": "Consulting",
+        "website": "https://globalventures.com",
+        "location": "Chicago, IL",
+        "pain_point": "low email response rates",
+        "recent_activity": "attended sales conference last week",
+        "company_size": "100-500 employees",
+        "notes": "Looking to scale outbound sales"
+    }
+]

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: email-automation
+    runtime: docker
+    plan: free
+    env: docker
+    envVars:
+      - key: GMAIL_CREDENTIALS
+        sync: false
+      - key: GMAIL_TOKEN
+        sync: false
+      - key: CAMPAIGN_MODE
+        value: production
+      - key: DAILY_LIMIT
+        value: "100"
+    buildCommand: docker build -t email-sender .
+    startCommand: python email_agent.py --leads sample_leads_shopify.json --campaign "Render_Campaign"

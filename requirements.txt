@@ -1,0 +1,23 @@
+# Email Automation System - Python Dependencies
+
+# Core dependencies
+pyyaml>=6.0
+
+# Google Gmail API
+google-auth>=2.16.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.80.0
+
+# OpenAI API (for AI personalization)
+openai>=1.0.0
+
+# MCP Server (Model Context Protocol)
+mcp>=0.1.0
+
+# Optional: Alternative AI providers
+# anthropic>=0.18.0  # For Claude
+# together>=0.2.0    # For local models
+
+# Utilities
+python-dateutil>=2.8.2

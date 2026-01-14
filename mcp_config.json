@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "gmail": {
+            "command": "python",
+            "args": [
+                "/Users/rishi/email sender/gmail_mcp_server.py"
+            ],
+            "env": {
+                "PYTHONPATH": "/Users/rishi/email sender"
+            }
+        }
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "templates": [
+        {
+            "id": "ai_html_to_shopify_liquid_agency_hook_first",
+            "subject_variations": [
+                "Quick question",
+                "About your Shopify work",
+                "Saw {{company_name}} on Shopify",
+                "Clients asking for Shopify?",
+                "AI sites → Shopify?"
+            ],
+            "body": "Hey {{company_name}} team,<br><br>Came across <strong>{{company_name}}</strong> on the <strong>{{source}}</strong> — <strong>{{outreach_hook}}</strong> caught my eye.<br><br>Noticed you also work on <strong>custom Shopify themes</strong> and <strong>migrations</strong>, so quick question:<br><br>do clients ever come in with <strong>AI-generated or HTML sites</strong> and then ask for a <strong>proper Shopify Liquid build</strong>?<br><br>That's what we handle for agencies — <strong>clean, native Liquid themes</strong> (<strong>OS 2.0</strong>, <strong>custom sections</strong>).<br><strong>First usable result in 24 hours.</strong><br><br>If this ever comes up on your end, <strong>worth a quick reply</strong>.<br><br>– Rishi<br>rishiworks.netlify.app",
+            "opening_variations": [
+                "Came across <strong>{{company_name}}</strong> on the <strong>{{source}}</strong> — <strong>{{outreach_hook}}</strong> stood out.",
+                "Found <strong>{{company_name}}</strong> via the <strong>{{source}}</strong>; liked your focus on <strong>{{outreach_hook}}</strong>.",
+                "Saw <strong>{{company_name}}</strong> listed on the <strong>{{source}}</strong> — <strong>{{outreach_hook}}</strong> was interesting."
+            ],
+            "value_proposition_variations": [
+                "We convert <strong>AI-generated or HTML sites</strong> into <strong>clean, native Shopify Liquid themes</strong> for agencies.",
+                "We help Shopify partners quietly handle <strong>non-Shopify → Shopify conversions</strong>.",
+                "We specialize in turning <strong>non-Shopify builds</strong> into <strong>production-ready Shopify themes</strong>."
+            ],
+            "closing_variations": [
+                "<strong>Worth a quick reply?</strong>",
+                "Happy to explain <strong>how we usually handle this</strong> if useful.",
+                "Let me know if this ever comes up on your side."
+            ]
+        },
+        {
+            "id": "ai_html_to_shopify_liquid_agency_personalized",
+            "subject_variations": [
+                "Quick question",
+                "About your Shopify work",
+                "Clients asking for Shopify?",
+                "AI sites → Shopify?",
+                "Regarding custom Shopify themes"
+            ],
+            "body": "Hey {{company_name}} team,<br><br>Came across <strong>{{company_name}}</strong> on the <strong>{{source}}</strong> — noticed you work on <strong>custom Shopify themes</strong> and <strong>migrations</strong>.<br><br>Saw that you focus on <strong>{{outreach_hook}}</strong>, which usually comes up when stores start reworking or rebuilding their Shopify setup.<br><br><strong>Quick question:</strong><br>do clients ever come in with <strong>AI-generated or HTML sites</strong> and then ask for a <strong>proper Shopify Liquid build</strong>?<br><br>That's what we handle for agencies — <strong>clean, native Liquid themes</strong> (<strong>OS 2.0</strong>, <strong>custom sections</strong>).<br><strong>First usable result in 24 hours.</strong><br><br>If this ever comes up on your end, <strong>worth a quick reply</strong>.<br><br>– Rishi<br>rishiworks.netlify.app",
+            "opening_variations": [
+                "Found <strong>{{company_name}}</strong> via the <strong>{{source}}</strong> — noticed your work around <strong>custom Shopify themes</strong>.",
+                "Came across <strong>{{company_name}}</strong> while browsing Shopify partners offering <strong>theme customization</strong>.",
+                "Saw <strong>{{company_name}}</strong> listed on the <strong>{{source}}</strong> with a focus on Shopify development."
+            ],
+            "value_proposition_variations": [
+                "We convert <strong>AI-generated or HTML sites</strong> into <strong>clean, native Shopify Liquid themes</strong> for agencies.",
+                "We help Shopify partners handle <strong>non-Shopify → Shopify migrations</strong> quietly and reliably.",
+                "We specialize in turning <strong>non-Shopify builds</strong> into <strong>production-ready Shopify themes</strong>."
+            ],
+            "closing_variations": [
+                "<strong>Worth a quick reply?</strong>",
+                "Happy to explain <strong>how we usually handle this</strong> if useful.",
+                "Let me know if this is something you ever run into."
+            ]
+        }
+    ],
+    "sender_info": {
+        "your_name": "Rishi",
+        "sender_signature": "– Rishi",
+        "portfolio_url": "rishiworks.netlify.app"
+    }
+}

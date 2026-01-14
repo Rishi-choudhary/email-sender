@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local files
+.DS_Store
+*.log
+.env
+.env.local
+
+# Credentials (NEVER commit these!)
+credentials.json
+token.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test files
+test_*.py
+*_test.py
+
+# Documentation drafts
+drafts/
+notes/
+
+# Artifacts
+.gemini/
+brain/
